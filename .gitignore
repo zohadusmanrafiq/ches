@@ -1,0 +1,12 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.import/
+export_presets.cfg
+exports/
+
+bin/*.dll
+bin/*.so
+bin/*.pdb
+
+godot-cpp/*.obj 

@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://mgp02mkor0at"]
+
+[ext_resource type="PackedScene" uid="uid://blljc2bh6yy38" path="res://models/chessboard.glb" id="1_noarx"]
+[ext_resource type="PackedScene" uid="uid://3epxexe43me2" path="res://models/chess_knight.glb" id="2_a0tk4"]
+[ext_resource type="PackedScene" uid="uid://bub5srm3tkcah" path="res://models/octopus_table_3d_model_free.glb" id="4_jka67"]
+[ext_resource type="PackedScene" uid="uid://bkinhg7srt60j" path="res://models/white_hooded_assassin_with_red_belt.glb" id="4_jsk3o"]
+[ext_resource type="PackedScene" uid="uid://wow7gerlya1s" path="res://models/mclaren_white_with_gold_free.glb" id="5_4arys"]
+[ext_resource type="PackedScene" uid="uid://ddvw0qehapx8n" path="res://models/chess_king_armor.glb" id="6_6iypd"]
+[ext_resource type="PackedScene" uid="uid://bx055dexfdvjx" path="res://models/evil_queen_mirror_warrior_clothes.glb" id="7_tereu"]
+[ext_resource type="PackedScene" uid="uid://bdn84im41btjv" path="res://models/white_centaur_archer.glb" id="8_cdqbm"]
+[ext_resource type="PackedScene" uid="uid://djovmjpae17mq" path="res://models/bishop__alfil.glb" id="9_cdqbm"]
+[ext_resource type="PackedScene" uid="uid://csvhm1xtggiu7" path="res://models/chess_king_2.glb" id="10_imku0"]
+[ext_resource type="PackedScene" uid="uid://nr5h2pcjr3dk" path="res://models/chess_rook.glb" id="11_wlxy5"]
+[ext_resource type="PackedScene" uid="uid://d3vnno4a8qh1l" path="res://models/queen_2.glb" id="12_3v7ru"]
+
+[node name="Node3D" type="Node3D" unique_id=589307452]
+
+[node name="chssbrd" parent="." unique_id=65827019 instance=ExtResource("1_noarx")]
+transform = Transform3D(1, 0, -0.00016849836, 0, 1, 0, 0.00016849836, 0, 1, 0, 0, 0)
+
+[node name="blkkntkng" parent="." unique_id=392417909 instance=ExtResource("2_a0tk4")]
+transform = Transform3D(0.016192649, 0, -1.9999344, 0, 2, 0, 1.9999344, 0, 0.016192649, 0.065151334, 1.0382053, -11.790803)
+
+[node name="blckkntqun" parent="." unique_id=666919426 instance=ExtResource("2_a0tk4")]
+transform = Transform3D(0.017453123, 0, -1.9999238, 0, 2, 0, 1.9999238, 0, 0.017453123, -0.014857173, 1.1180254, -2.212685)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1333917948]
+transform = Transform3D(0.058136046, -0.987721, 0.14500819, 0, 0.14525387, 0.9893944, -0.99830866, -0.05751948, 0.008444485, 9.8211975, 15.288818, -5.8060703)
+
+[node name="ChessBoard" type="ChessBoard" parent="." unique_id=660183161 node_paths=PackedStringArray("white_knights", "black_knights")]
+white_knights = [NodePath("../whtkntkng"), NodePath("../whtkntqun")]
+black_knights = [NodePath("../blkkntkng"), NodePath("../blckkntqun")]
+transform = Transform3D(1, 0, 0, 0, 0.9686107, 0.2485826, 0, -0.2485826, 0.9686107, 0, 0, 0)
+
+[node name="tble" parent="." unique_id=2091803016 instance=ExtResource("4_jka67")]
+transform = Transform3D(20, 0, 0, 0, 20, 0, 0, 0, 20, 7.653527, -11.509801, -4.799551)
+
+[node name="whtbshpkng" parent="." unique_id=279639143 instance=ExtResource("4_jsk3o")]
+transform = Transform3D(-1.9998728, 0, 0.022555651, 0, 2, 0, -0.022555651, 0, -1.9998728, 13.779463, 1.0775086, -9.981079)
+
+[node name="whtbshpqun" parent="." unique_id=573104431 instance=ExtResource("4_jsk3o")]
+transform = Transform3D(-1.9998728, 0, 0.022555651, 0, 2, 0, -0.022555651, 0, -1.9998728, 13.779463, 1.0775086, -4.0638466)
+
+[node name="whtrkqun" parent="." unique_id=916860148 instance=ExtResource("5_4arys")]
+transform = Transform3D(5.841216e-08, 0, -0.3, 0, 0.3, 0, 0.3, 0, 5.841216e-08, 14.122699, 0, -0.08556795)
+
+[node name="whtrkkng" parent="." unique_id=1454927094 instance=ExtResource("5_4arys")]
+transform = Transform3D(5.841216e-08, 0, -0.3, 0, 0.3, 0, 0.3, 0, 5.841216e-08, 14.122699, 0, -14.010064)
+
+[node name="whtkng" parent="." unique_id=714160862 instance=ExtResource("6_6iypd")]
+transform = Transform3D(-0.0140306195, 0, -1.199918, 0, 1.2, 0, 1.199918, 0, -0.0140306195, 14.116482, 0.08142972, -7.9930625)
+
+[node name="whtqun" parent="." unique_id=1628928028 instance=ExtResource("7_tereu")]
+transform = Transform3D(0.00026314333, 0, -0.09999965, 0, 0.099999994, 0, 0.09999965, 0, 0.00026314333, 14.123668, 0, -5.9789596)
+
+[node name="whtkntkng" parent="." unique_id=1476552649 instance=ExtResource("8_cdqbm")]
+transform = Transform3D(0.028285906, 0, -1.4997333, 0, 1.5, 0, 1.4997333, 0, 0.028285906, 14.199885, 1.5245105, -12.024845)
+
+[node name="whtkntqun" parent="." unique_id=745465003 instance=ExtResource("8_cdqbm")]
+transform = Transform3D(0.028285906, 0, -1.4997333, 0, 1.5, 0, 1.4997333, 0, 0.028285906, 14.199885, 1.5245105, -2.1152658)
+
+[node name="blkbshpqun" parent="." unique_id=499013466 instance=ExtResource("9_cdqbm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.18304062, 1.1170101, -3.9685764)
+
+[node name="blkbshpkng" parent="." unique_id=794599169 instance=ExtResource("9_cdqbm")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -0.18304062, 1.1170101, -10.042318)
+
+[node name="blkkng" parent="." unique_id=1915569261 instance=ExtResource("10_imku0")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.032402992, 1.1152524, -8.010233)
+
+[node name="blkrkkng" parent="." unique_id=1111169136 instance=ExtResource("11_wlxy5")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.03240347, 1.0687112, -13.944349)
+
+[node name="blkrkqun" parent="." unique_id=2033600999 instance=ExtResource("11_wlxy5")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0.03240347, 1.0687112, 0.0012264252)
+
+[node name="blkqun" parent="." unique_id=941799772 instance=ExtResource("12_3v7ru")]
+transform = Transform3D(0.02, 0, 0, 0, 0.02, 0, 0, 0, 0.02, -0.06384611, 1.0749974, -5.9665565)
